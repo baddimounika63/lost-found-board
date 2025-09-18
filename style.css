@@ -1,0 +1,118 @@
+/* Brand palette */
+:root{
+  --lf-primary:#0077b6;   /* deep blue */
+  --lf-primary-2:#00b4d8; /* aqua */
+  --lf-dark:#023e8a;      /* navy */
+  --lf-success:#2ca58d;
+  --lf-warning:#ffd166;
+  --lf-light:#f8f9fd;
+}
+
+html,body{height:100%;}
+body{
+  background: linear-gradient(135deg, #f6f9ff 0%, #eef4ff 60%, #eaf7ff 100%);
+  color:#344054;
+}
+
+/* Navbar */
+.lf-navbar{
+  background: linear-gradient(90deg, var(--lf-dark), var(--lf-primary));
+}
+
+/* Hero */
+.lf-hero{
+  min-height: 56vh;
+  background:
+    linear-gradient( to bottom, rgba(2,62,138,0.55), rgba(0,180,216,0.45) ),
+    url('https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat;
+}
+.opacity-90{opacity:.9}
+
+/* Page headers */
+.lf-page-header{
+  background: linear-gradient(90deg, var(--lf-dark), var(--lf-primary));
+  padding: 3.2rem 0;
+}
+
+/* Stat cards */
+.stat-card{
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+}
+
+/* Form shell */
+.lf-form{
+  background: #ffffffcc;
+  border: 1px solid #efefef;
+  border-radius: 14px;
+  backdrop-filter: blur(4px);
+}
+
+/* Cards */
+.card-img-top{
+  height: 180px;
+  object-fit: cover;
+}
+.lf-card:hover{
+  transform: translateY(-3px);
+  box-shadow: 0 0.75rem 1.25rem rgba(2,62,138,.15);
+}
+.lf-card{
+  transition: .2s ease;
+  /* Lost vs Found card border highlights */
+.lf-card.lost { border-left: 4px solid var(--lf-warning); }
+.lf-card.found { border-left: 4px solid var(--lf-success); }
+
+}
+
+/* Badges */
+.badge-lost{ background: var(--lf-warning); color:#2b2b2b; }
+.badge-found{ background: #61d095; color:#0b3d2e; }
+
+/* Footer */
+.lf-footer{
+  background: linear-gradient(180deg, var(--lf-dark), #0c2e74);
+}
+
+/* Buttons tweaks */
+.btn-primary{
+  background: var(--lf-primary);
+  border-color: var(--lf-primary);
+}
+.btn-primary:hover{
+  background: #0b8ccf;
+  border-color: #0b8ccf;
+}
+.btn-success{
+  background: var(--lf-success);
+  border-color: var(--lf-success);
+}
+
+/* Utility */
+.small-muted{font-size:.9rem;color:#667085;}
+/* Resolved badge */
+.badge-resolved {
+  background: #198754; /* Bootstrap green */
+  color: #fff;
+}
+/* Image previews on forms */
+#lostPreview, #foundPreview {
+  border: 2px solid var(--lf-primary-2);
+  border-radius: 8px;
+  object-fit: cover;
+}
+/* Toast customization */
+.toast {
+  border-radius: 10px;
+  box-shadow: 0 0.5rem 1rem rgba(0,0,0,0.1);
+}
+/* Browse grid cards */
+#browseGrid .card {
+  border-radius: 14px;
+}
+/* Mobile responsiveness for hero */
+@media (max-width: 576px){
+  .lf-hero h1 { font-size: 1.75rem; }
+  .lf-hero p { font-size: 1rem; }
+}
